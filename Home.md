@@ -5,3 +5,5 @@ Welcome to the docs wiki!
 https://wiki.melbournemakerspace.org/
 
 https://wiki.brisbanemaker.space/
+
+https://wiki.milwaukeemakerspace.org/
