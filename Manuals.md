@@ -15,7 +15,7 @@ Currently set up in table saw mode.
 [Operating Manual](https://www.tocact.org.au/manuals/RouterJigsawTableSeries2000-Jul95.pdf) - At Tocact\
 Currently set up in router mode.
 
-- Ryobi RCO2300 Metal Cut-off machine
+- Ryobi RCO2300 Metal Cut-off machine\
 [User Manual](https://github.com/makehackvoid/docs/blob/main/tools/ryobi/RCO2300%20-%20User%20Manual.pdf)\
 On loan from Stuart Young.
 
