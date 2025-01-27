@@ -19,5 +19,7 @@ Currently set up in router mode.
 [User Manual](https://github.com/makehackvoid/docs/blob/main/tools/ryobi/RCO2300%20-%20User%20Manual.pdf)\
 On loan from Stuart Young.
 
-
+- BlackRidge BR140D Air Compressor\
+[Manual](https://github.com/makehackvoid/docs/blob/main/tools/blackridge/BlackRidge-BR140D.pdf)\
+On loan from Stuart Young.
 
