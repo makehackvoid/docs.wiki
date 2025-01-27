@@ -8,10 +8,11 @@ Used to make Kreg joints.
 
 - Triton 2000 Series Workcentre - Table Saw\
 [Assembly & operating manual](https://www.manualslib.com/manual/1310987/Triton-2000.html) - At ManualsLib\
+[Assembly & operating manual](https://www.tocact.org.au/manuals/WCA201Instructs.pdf) - At Tocact\
 Currently set up in table saw mode.
 
 - Triton 2000 Series Workcentre - Router Table\
-[Operating Manual](https://www.tocact.org.au/manuals/RouterJigsawTableSeries2000-Jul95.pdf)\
+[Operating Manual](https://www.tocact.org.au/manuals/RouterJigsawTableSeries2000-Jul95.pdf) - At Tocact\
 Currently set up in router mode.
 
 
