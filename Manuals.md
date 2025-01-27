@@ -6,8 +6,12 @@ The following tools are located in the workshop.
 [Owners manual](https://github.com/makehackvoid/docs/blob/main/tools/kreg-jig-hd/files/KJHD_NA.pdf)\
 Used to make Kreg joints.
 
-- Triton 2000 Series Workcentre
-[Assembly & operating manual](https://www.manualslib.com/manual/1310987/Triton-2000.html)\
+- Triton 2000 Series Workcentre - Table Saw\
+[Assembly & operating manual](https://www.manualslib.com/manual/1310987/Triton-2000.html) - At ManualsLib\
 Currently set up in table saw mode.
+
+- Triton 2000 Series Workcentre - Router Table\
+[Operating Manual](https://www.tocact.org.au/manuals/RouterJigsawTableSeries2000-Jul95.pdf)\
+Currently set up in router mode.
 
 
