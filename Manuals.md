@@ -33,7 +33,7 @@ Max material size is 340mm x 225mm. Max cut size is 316mm x 216mm.\
 Recommended to use Laser Ply or Acrylic. For cutting, max thickness is 4mm. Will require multiple passes.\
 DO NOT adjust the laser power (current) knob, as this will shorten the life of the laser tube.
 
-- 3D Printer - Voxelabs Aquilla X2
+- 3D Printer - Voxelabs Aquilla X2\
 [Manual](https://enfss.voxelab3dp.com/10000/software/d0e7ef9ce2588f3a87c4cae9c20aaf47.pdf)\
 Currently not operational (still needs tuning after e-step settings were recently corrected).\
 Has a 0.4mm nozzle. Has been upgraded with a 220mm x 220mm magnetic build plate.\
