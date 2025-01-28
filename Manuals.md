@@ -35,6 +35,18 @@ DO NOT adjust the laser power (current) knob, as this will shorten the life of t
 
 - 3D Printer - Voxelabs Aquilla X2\
 [Manual](https://enfss.voxelab3dp.com/10000/software/d0e7ef9ce2588f3a87c4cae9c20aaf47.pdf)\
-Currently not operational (still needs tuning after e-step settings were recently corrected).\
-Has a 0.4mm nozzle. Has been upgraded with a 220mm x 220mm magnetic build plate.\
+Currently not operational (needs tuning after e-step settings were recently corrected).\
+Has a 0.4mm nozzle, 1.75mm filament. Print volume of 220 x 220 x 250mm. No enclosure. Has been upgraded with a magnetic build plate.\
+Cura on the PC next to the laser cutter has been set up with a suitable profile.
+
+- 3D Printer - Cocoon Create ModelMaker\
+[Manuals and Guides](https://support.cocoonproducts.com.au/hc/en-au/sections/360000182955-Cocoon-Create-Model-Maker-3D-Printer)\
+Has a 0.4mm nozzle, 1.75mm filament. Print volume of 120 x 135 x 100mm. No enclosure.\
+Cura on the PC next to the laser cutter has been set up with a suitable profile.
+
+- 3D Printer - Lulzbot Taz 5\
+[Manual](https://download.lulzbot.com/TAZ/5.0.1/documentation/Manual/Manual.pdf)\
+[Quick Start Guide](https://download.lulzbot.com/TAZ/5.0.1/documentation/Quick_Start_Guide/final/quick_start_guide.pdf)\
+Currently not operational (needs tuning and a general service, plus construction of an enclosure).\
+Has a 0.5mm nozzle, 3mm filament. Print volume of 298 x 275 x 250mm. No enclosure (currently).\
 Cura on the PC next to the laser cutter has been set up with a suitable profile.
