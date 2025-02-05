@@ -36,7 +36,7 @@ A list of some of the test equipment at the space.
 # Soldering Irons
 * Hakko 936 Soldering Stations (Many)\
 **Details:** ESD Safe
-* 
+
 * YiHUA 858D SMD Hot Air Rework Station
 
 * DuraTech TS-1574 SMD Hot Air Rework Station
