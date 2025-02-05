@@ -1,0 +1,42 @@
+A list of some of the test equipment at the space.
+
+# Power Supplies
+
+* GW Instek GPC-3030\
+**Details:** Dual output, 0-30V, 3A per channel. Separate 5V, 3A output. 195W max. Channels can be wired in serial/parallel to boost voltage/current output.\
+**Note:** Analog meters
+
+* PowerTech MP-3842\
+**Details: Single output 0-36V, 0-5A. 81W max.\
+**Note:** LED screen\
+**Assets:** [Manual](https://media.jaycar.com.au/product/resources/MP3842_manualMain_77889.pdf) - at Jaycar
+
+* PowerTech MP-3081
+**Details: Single output, 0-30V, 0-3A.\
+**Note:** Analog meters
+
+# Scopes
+
+* Fluke PM3082 Oscilloscope\
+**Details: Analog Dual channel w/separate trigger, 100MHz.\
+**Assets:** [Manual](https://assets.fluke.com/manuals/PM3082__umeng0000.pdf) - at Fluke
+
+# Multimeters
+
+* HP3478A Desk Multimeter\
+**Details:** 300Vdc/Vac, 3A @ 250V, +-500Vpk Max, 4-wire resistance option, HP-IB/IEEE-488 support.\
+**Assets:** [Specs and Service manual](https://hpwiki.org/3478a_multimeter) - at HPWiki
+
+# Function Generators
+
+* Aim TTi TG2000 20 Mhz DDS Function Generator
+**Details:** Supports VCA in, Trig/Gate in, 50/600 Ohm plus TTL output.
+**Assets:** [Product page with specs and manuals](https://www.aimtti.com/product-category/function-generators/aim-tg2000series) - at Aim TTi
+
+# Soldering Irons
+* Hakko 936 Soldering Stations (Many)
+**Details:** ESD Safe
+
+* YiHUA 858D SMD Hot Air Rework Station
+
+* DuraTech TS-1574 SMD Hot Air Rework Station
