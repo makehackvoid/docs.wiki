@@ -7,18 +7,18 @@ A list of some of the test equipment at the space.
 **Note:** Analog meters
 
 * PowerTech MP-3842\
-**Details: Single output 0-36V, 0-5A. 81W max.\
+**Details:** Single output 0-36V, 0-5A. 81W max.\
 **Note:** LED screen\
 **Assets:** [Manual](https://media.jaycar.com.au/product/resources/MP3842_manualMain_77889.pdf) - at Jaycar
 
-* PowerTech MP-3081
-**Details: Single output, 0-30V, 0-3A.\
+* PowerTech MP-3081\
+**Details:** Single output, 0-30V, 0-3A.\
 **Note:** Analog meters
 
 # Scopes
 
 * Fluke PM3082 Oscilloscope\
-**Details: Analog Dual channel w/separate trigger, 100MHz.\
+**Details:** Analog Dual channel w/separate trigger, 100MHz.\
 **Assets:** [Manual](https://assets.fluke.com/manuals/PM3082__umeng0000.pdf) - at Fluke
 
 # Multimeters
@@ -29,14 +29,14 @@ A list of some of the test equipment at the space.
 
 # Function Generators
 
-* Aim TTi TG2000 20 Mhz DDS Function Generator
+* Aim TTi TG2000 20 Mhz DDS Function Generator\
 **Details:** Supports VCA in, Trig/Gate in, 50/600 Ohm plus TTL output.
 **Assets:** [Product page with specs and manuals](https://www.aimtti.com/product-category/function-generators/aim-tg2000series) - at Aim TTi
 
 # Soldering Irons
-* Hakko 936 Soldering Stations (Many)
+* Hakko 936 Soldering Stations (Many)\
 **Details:** ESD Safe
-
+* 
 * YiHUA 858D SMD Hot Air Rework Station
 
 * DuraTech TS-1574 SMD Hot Air Rework Station
