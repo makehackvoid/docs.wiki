@@ -54,3 +54,8 @@ Cura on the PC next to the laser cutter has been set up with a suitable profile.
 - 3D Pen - Cocoon Create 3D Pen\
 [Manual and Getting Started](https://support.cocoonproducts.com.au/hc/en-au/sections/360000183235-Cocoon-Create-3D-Pen)\
 Nozzle: 0.7mm. Filament: 1.75mm PLA/ABS. Hand-held operation.
+
+# Sewing Machines
+
+- Sterling MD17329 Sewing Machine\
+[Manual](https://www.manualslib.com/manual/1895340/Aldi-Easy-Home-Md-17329.html) - At ManualsLib
