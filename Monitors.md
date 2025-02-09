@@ -12,7 +12,7 @@ List of the monitors at the space and their specifications.
 1 x AV Composite In (Video + L/R)\
 1 x AV Component In (YPbPr + L/R)
 
-* Dell 2401f (2410?)\
+* Dell 2410f\
 **Details:** 24in, IPS, FHD, HDCP, 16:10\
 **Pixels:** 1920 x 1200, **Refresh:** H = 30-81 kHz, V = 56-76 Hz\
 **Connectors:** 1 x HDMI\
