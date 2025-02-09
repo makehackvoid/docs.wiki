@@ -1,8 +1,8 @@
 
 * Sterling MD17329 Sewing Machine\
-**Details:** Standard domestic sewing machine with 
+**Details:** Standard domestic sewing machine\
 **Assets:** [Manual](https://www.manualslib.com/manual/1895340/Aldi-Easy-Home-Md-17329.html) - At ManualsLib
 
-* Bernina 840/850
-**Details:** Industrial sewing machine, capable of sewing canvas/denim
+* Bernina 840/850\
+**Details:** Industrial sewing machine, capable of sewing canvas/denim\
 **Assets:** [Manual](https://www.bernina.com/bernina/media/Support/Sewing_Quilting_Embroidery/Out_of_Print_Manuals/BERNINA-840-841-842-Manual.pdf) - At Bernina
