@@ -27,6 +27,15 @@ A list of some of the test equipment at the space.
 **Details:** 300Vdc/Vac, 3A @ 250V, +-500Vpk Max, 4-wire resistance option, HP-IB/IEEE-488 support.\
 **Assets:** [Specs and Service manual](https://hpwiki.org/3478a_multimeter) - at HPWiki
 
+* RPG DM1800\
+**Details:** 1000Vdc/700Vac, 20A (Unfused). Frequency (20kHz), Temp (Thermocouple), Capacitance, NPN/PNP Transistor test, Diode test.
+
+* Digitech QM1523\
+**Details:** 500Vac/Vdc, 10A (Unfused). NPN/PNP Transistor test, Diode test.
+
+* Digitech QM1323\
+**Details:** 500Vac/Vdc, 10A (Fused), Frequency/PWM, Temp (Thermocouple), Capacitance, Diode test
+
 # Function Generators
 
 * Aim TTi TG2000 20 Mhz DDS Function Generator\
