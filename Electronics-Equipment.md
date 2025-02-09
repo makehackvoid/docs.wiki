@@ -49,3 +49,12 @@ A list of some of the test equipment at the space.
 * YiHUA 858D SMD Hot Air Rework Station
 
 * DuraTech TS-1574 SMD Hot Air Rework Station
+
+# Digital Microscope
+
+* Digitech QC-3752 Wi-Fi Digital Microscope\
+**Details:** 2MP, 10-200x, Supports Wi-Fi or USB. USB Mini connector.\
+**Assets:**\
+[Product Page](https://www.jaycar.com.au/2mp-wi-fi-digital-microscope-with-professional-led-backlit-stand/p/QC3752)\
+[Manual](https://d3mk240zzrnosz.cloudfront.net/assets/QC3752_manualMain_69019.pdf)\
+[Software](https://d3mk240zzrnosz.cloudfront.net/assets/QC3752_softwareMain_87840.zip)
