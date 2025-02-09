@@ -22,8 +22,3 @@ On loan from Stuart Young.
 - BlackRidge BR140D Air Compressor\
 [Manual](https://github.com/makehackvoid/docs/blob/main/tools/blackridge/BlackRidge-BR140D.pdf)\
 On loan from Stuart Young.
-
-# Sewing Machines
-
-- Sterling MD17329 Sewing Machine\
-[Manual](https://www.manualslib.com/manual/1895340/Aldi-Easy-Home-Md-17329.html) - At ManualsLib
