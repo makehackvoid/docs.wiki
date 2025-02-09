@@ -45,6 +45,14 @@ List of the monitors at the space and their specifications.
 1x DVI-D\
 1x D-sub VGA
 
+* Dell 1907FPf\
+**Details:** 19in, Active TFT, 5:4\
+**Pixels:** 1280 x 1024\
+**Refresh:** H = 30-81 kHz, V= 56-76 Hz\
+**Connectors:**\
+1x DVI-D\
+1x D-sub VGA
+
 * HP ZR2440w\
 **Details:** 24in, e-IPS, W-LED, HDCP, 16:10\
 **Pixels:** 1920 x 1200\
