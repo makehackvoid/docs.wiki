@@ -14,7 +14,6 @@ A list of some of the test equipment at the space.
 **Details:** Single output, 3-15Vdc, 0-40A. Usually set to 13.8V, belongs to HamSIG.\
 **Note:** Digital meters
 
-
 * PowerTech MP-3842\
 **Details:** Single output 0-36V, 0-5A. 81W max.\
 **Note:** LED screen\
