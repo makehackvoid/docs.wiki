@@ -21,6 +21,10 @@ A list of some of the test equipment at the space.
 **Details:** Analog Dual channel w/separate trigger, 100MHz.\
 **Assets:** [Manual](https://assets.fluke.com/manuals/PM3082__umeng0000.pdf) - at Fluke
 
+* Kikusui COS-5041 Oscilloscope\
+**Details:** Analog Dual channel w/separate trigger, 40MHz.\
+**Assets:** [Manual](https://manual.kikusui.co.jp/C/COS5040_5041_E.pdf) - at Kikusui
+
 # Multimeters
 
 * HP3478A Desk Multimeter\
