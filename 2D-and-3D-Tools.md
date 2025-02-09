@@ -1,5 +1,3 @@
-2D/3D Tools
-
 - Laser Cutter using K40 Whisperer (40w)\
 [Software Download](https://www.scorchworks.com/K40whisperer/k40whisperer.html)\
 [Software reference Manual](https://www.scorchworks.com/K40whisperer/k40w_manual.html)\
