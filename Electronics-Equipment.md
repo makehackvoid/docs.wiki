@@ -6,14 +6,21 @@ A list of some of the test equipment at the space.
 **Details:** Dual output, 0-30V, 3A per channel. Separate 5V, 3A output. 195W max. Channels can be wired in serial/parallel to boost voltage/current output.\
 **Note:** Analog meters
 
+* PowerTech MP-3081\
+**Details:** Single output, 0-30V, 0-3A.\
+**Note:** Analog meters
+
+* PowerTech MP-3090\
+**Details:** Single output, 3-15Vdc, 0-40A. Usually set to 13.8V, belongs to HamSIG.\
+**Note:** Digital meters
+
+
 * PowerTech MP-3842\
 **Details:** Single output 0-36V, 0-5A. 81W max.\
 **Note:** LED screen\
 **Assets:** [Manual](https://media.jaycar.com.au/product/resources/MP3842_manualMain_77889.pdf) - at Jaycar
 
-* PowerTech MP-3081\
-**Details:** Single output, 0-30V, 0-3A.\
-**Note:** Analog meters
+
 
 # Transformers
 
