@@ -15,6 +15,14 @@ A list of some of the test equipment at the space.
 **Details:** Single output, 0-30V, 0-3A.\
 **Note:** Analog meters
 
+# Transformers
+
+* Tortech ISO-600ES 240Vac Isolation Transformer\
+**Details:** 240Vac 600VA. No earth pin connected on output.
+
+* Arlec TF60932 240Vac to 115Vac Step-down Transformer\
+**Details:** Output of 115Vac @ 0.53A (61W max), No earth pin on 115Vac side.
+
 # Scopes
 
 * Fluke PM3082 Oscilloscope\
