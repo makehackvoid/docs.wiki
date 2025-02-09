@@ -1,5 +1,10 @@
 List of the monitors at the space and their specifications.
 
+* BMC BM-12AE\
+**Details:** 12in, Monochrome CRT\
+**Connectors:**\
+1 x AV Composite In (Video)
+
 * Dell 2711b\
 **Details:** 27in, H-IPS, QHD, HDCP, 16:9\
 **Pixels:** 2560 x 1440\
