@@ -14,21 +14,35 @@ Currently set up in table saw mode.
 [Operating Manual](https://www.tocact.org.au/manuals/RouterJigsawTableSeries2000-Jul95.pdf) - At Tocact\
 Currently set up in router mode with the Ryobi RRT1600 Router mounted in it.
 
-- Ryobi RRT1600 Router\
-Mounted in the Triton Router table above.
+- Ryobi RRT1600 Plunge Router\
+[Manual](https://ttianz.widen.net/content/tuyivhndnl/original/RRT1600---User-Manual.pdf?u=80nmdp&download=true) - at Ryobi\
+[Manual](http://servicedocs.ttibrands.com.au/assets/Uploads/docs/RRT1600-S-User-Manual.pdf) - At TTi Brands
+1600W, Mounted in the Triton Router table above.
 
-- Makita 9035 Sander
+- Makita 9035 Finishing Sander
+[Manual](https://www.manualslib.com/manual/98485/Makita-9035.html)
+93 mm x 185 mm sanding pad size, 10k rev/min
 
-- Makita BO3700-SP Finishing Sander
+- Makita BO3700-SP Finishing Sander\
+[Manual](https://www.manualslib.com/manual/98504/Makita-Bo3700.html) - At ManualsLib\
+[Manual](https://www.makita.ca/data/upload/owners_manuals/BO3700%20-%20EN,%20FR%20&%20SP_owner_English.pdf) - At Makita Canada\
+93 mm x 185 mm sanding pad size, 10k orbits/min
 
-- Ozito CMG-403 Mitre Saw
+- Ozito CMG-403 Compound Mitre Saw\
+[Manual](https://device.report/m/da6f55be294b16fba500afcfdfda36abee4727f442be4ce662c9b3b172dda7d7) - At DeviceReport\
+1200W, 210mm blade, 
 
 - Ozito OZJS400A Jigsaw
+[Manual](https://www.manualslib.com/manual/979648/Ozito-Ozjs400a.html) - At ManualsLib\
+400W, 18mm stroke, Bayonet blade fitting.
 
 - Ozito NSG-5000 Brad Nailer & Stapler
+[Manual](http://cdn2.blocksassets.com/assets/ozito/ozito-product-manuals/SSxgRoYdW0D3pYu/NSG-5000-Manual-Online.pdf) - At Ozito\
+50W, C1 nails (15-30mm), Narrow Crown staples (15-25mm).
 
 - Elektra Beckum BAS250G Bandsaw\
 250W, max 100mm throat height.\
+Cannot find an exact manual. Similar to the [BAS316](https://www.manualslib.com/manual/661007/Elektra-Beckum-Bas-315.html) - At ManualsLib
 **_Currently non-operational_** and tagged appropriately.
 
 - Ryobi RCO2300 Metal Cut-off machine\
