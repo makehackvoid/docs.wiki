@@ -1,4 +1,4 @@
-Welcome to the docs wiki!
+Welcome to the MHV docs wiki!
 
 # MHV Wiki
 
