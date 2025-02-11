@@ -19,8 +19,8 @@ Currently set up in router mode with the Ryobi RRT1600 Router mounted in it.
 [Manual](http://servicedocs.ttibrands.com.au/assets/Uploads/docs/RRT1600-S-User-Manual.pdf) - At TTi Brands
 1600W, Mounted in the Triton Router table above.
 
-- Makita 9035 Finishing Sander
-[Manual](https://www.manualslib.com/manual/98485/Makita-9035.html)
+- Makita 9035 Finishing Sander\
+[Manual](https://www.manualslib.com/manual/98485/Makita-9035.html) - At ManualsLib\
 93 mm x 185 mm sanding pad size, 10k rev/min
 
 - Makita BO3700-SP Finishing Sander\
@@ -30,25 +30,29 @@ Currently set up in router mode with the Ryobi RRT1600 Router mounted in it.
 
 - Ozito CMG-403 Compound Mitre Saw\
 [Manual](https://device.report/m/da6f55be294b16fba500afcfdfda36abee4727f442be4ce662c9b3b172dda7d7) - At DeviceReport\
-1200W, 210mm blade, 
+1200W, 210mm blade (16mm bore), 45° left to 45° right, 45° bevel, 4200rpm (no load).
 
-- Ozito OZJS400A Jigsaw
+- Ozito OZJS400A Jigsaw\
 [Manual](https://www.manualslib.com/manual/979648/Ozito-Ozjs400a.html) - At ManualsLib\
 400W, 18mm stroke, Bayonet blade fitting.
 
-- Ozito NSG-5000 Brad Nailer & Stapler
+- Ozito NSG-5000 Brad Nailer & Stapler\
 [Manual](http://cdn2.blocksassets.com/assets/ozito/ozito-product-manuals/SSxgRoYdW0D3pYu/NSG-5000-Manual-Online.pdf) - At Ozito\
 50W, C1 nails (15-30mm), Narrow Crown staples (15-25mm).
 
 - Elektra Beckum BAS250G Bandsaw\
+Cannot find an exact manual. Similar to the [BAS316](https://www.manualslib.com/manual/661007/Elektra-Beckum-Bas-315.html) - At ManualsLib\
 250W, max 100mm throat height.\
-Cannot find an exact manual. Similar to the [BAS316](https://www.manualslib.com/manual/661007/Elektra-Beckum-Bas-315.html) - At ManualsLib
 **_Currently non-operational_** and tagged appropriately.
 
 - Ryobi RCO2300 Metal Cut-off machine\
-[User Manual](https://github.com/makehackvoid/docs/blob/main/tools/ryobi/RCO2300%20-%20User%20Manual.pdf)\
+[Manual](https://github.com/makehackvoid/docs/blob/main/tools/ryobi/RCO2300%20-%20User%20Manual.pdf) - Local\
+[Manual](https://ttianz.widen.net/content/ebu5mr34mf/original/RCO2300---User-Manual.pdf?u=80nmdp&download=true) - At Ryobi Australia\
+2300W, 355mm wheel dia, 3mm thick, 25.4mm arbor, 4280 rpm (no load), 91.5 dB(A) pressure, 104.5 dB(A) power.\
 On loan from Stuart Young.
 
 - BlackRidge BR140D Air Compressor\
-[Manual](https://github.com/makehackvoid/docs/blob/main/tools/blackridge/BlackRidge-BR140D.pdf)\
+[Manual](https://github.com/makehackvoid/docs/blob/main/tools/blackridge/BlackRidge-BR140D.pdf) - Local\
+[Manual](https://www.supercheapauto.com.au/on/demandware.static/-/Library-Sites-supercheap-shared-library/default/dw2aa8642a/productsheets/545696.pdf) - At SuperCheap Auto\
+2.5HP, 140L/min, 30L tank, 1-115psi, Nitto style air hose connectors.\
 On loan from Stuart Young.
