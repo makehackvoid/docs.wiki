@@ -28,7 +28,7 @@ Mounted in the Triton Router table above.
 - Ozito NSG-5000 Brad Nailer & Stapler
 
 - Elektra Beckum BAS250G Bandsaw\
-250W, max 100mm throat height.
+250W, max 100mm throat height.\
 **_Currently non-operational_** and tagged appropriately.
 
 - Ryobi RCO2300 Metal Cut-off machine\
