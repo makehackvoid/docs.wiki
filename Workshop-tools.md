@@ -19,6 +19,9 @@ Currently set up in router mode with the Ryobi RRT1600 Router mounted in it.
 [Manual](http://servicedocs.ttibrands.com.au/assets/Uploads/docs/RRT1600-S-User-Manual.pdf) - At TTi Brands
 1600W, Mounted in the Triton Router table above.
 
+- Ryobi R-150 Handy Router\
+750W, 24k RPM.
+
 - Makita 9035 Finishing Sander\
 [Manual](https://www.manualslib.com/manual/98485/Makita-9035.html) - At ManualsLib\
 93 mm x 185 mm sanding pad size, 10k rev/min
@@ -36,9 +39,35 @@ Currently set up in router mode with the Ryobi RRT1600 Router mounted in it.
 [Manual](https://www.manualslib.com/manual/979648/Ozito-Ozjs400a.html) - At ManualsLib\
 400W, 18mm stroke, Bayonet blade fitting.
 
+- Ryobi C0J7510E CommandForce Orbital Action Jigsaw\
+750W, 500-3000/min
+
+- Hitachi C9 Circular Saw\
+2000W, 235mm, 5000 rev/min
+
+- Ryobi HW-660 Circular Saw\
+1500W, 184mm, 5000 rev/min
+
+- Ozito DSR-2000 Detail Sander\
+200W, 15k/min, 140 x 140 x 80mm pad size
+
+- Ozito FSR-3000 Electric File Sander\
+260W, 330-550m/min, 13 x 457mm belt
+
+- Taurus TTA-11241 Belt & Disc Sander\
+375W, 1450 rev/min, Table tilt: 0-45°, Belt tilt: 0-90°
+Disc dia: 150mm, Belt Size: 914mm x 100mm
+
 - Ozito NSG-5000 Brad Nailer & Stapler\
 [Manual](http://cdn2.blocksassets.com/assets/ozito/ozito-product-manuals/SSxgRoYdW0D3pYu/NSG-5000-Manual-Online.pdf) - At Ozito\
 50W, C1 nails (15-30mm), Narrow Crown staples (15-25mm).
+
+- Ozito HGN-2100 Heat Gun\
+2000W, 50-450°C/90-600°C
+
+- USB Snake Scope N14207
+
+- ToolPRO 417964 Compression Test Kit
 
 - Elektra Beckum BAS250G Bandsaw\
 Cannot find an exact manual. Similar to the [BAS316](https://www.manualslib.com/manual/661007/Elektra-Beckum-Bas-315.html) - At ManualsLib\
@@ -60,3 +89,8 @@ On loan from Stuart Young.
 [Manual](https://www.supercheapauto.com.au/on/demandware.static/-/Library-Sites-supercheap-shared-library/default/dw2aa8642a/productsheets/545696.pdf) - At SuperCheap Auto\
 2.5HP, 140L/min, 30L tank, 1-115psi, Nitto style air hose connectors.\
 On loan from Stuart Young.
+
+- Bosch PWS 1000 Angle Grinder
+
+- Makita GA9000 Angle Grinder\
+2300W, 230mm disc, 6500 rev/min
