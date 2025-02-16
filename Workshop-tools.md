@@ -93,25 +93,36 @@ Disc dia: 150mm, Belt Size: 914mm x 100mm
 - Sturdee 633 Bench Grinder\
 250W, Wheel size: 152mm (6"), 3000 rev/min
 
-- Bosch PWS 1000 Angle Grinder
+- Bosch PWS 1000 Angle Grinder\
+[Manual](https://www.manuals.ca/bosch/pws-1000/manual) - At Manuals.ca\
+400W, 100mm disc, 11000 rev/min
 
 - Makita GA9000 Angle Grinder\
-2300W, 230mm disc, 6500 rev/min
+2300W, 230mm disc, 6500 rev/min\
+[Manual](https://media.makita.co.nz/_media/user-manuals/G/GA9000-UG.pdf) - At Makita NZ\
+[Manual](https://www.manualslib.com/manual/1102125/Makita-Ga9000.html) - At ManualsLib\
+_**Requires supervision during use.**_
 
 # Machine Tools
 
-- Baumr-AG BWL-06 Wood Lathe
+- Baumr-AG BWL-06 Mini Wood Turning Lathe\
+[Product Page(https://www.baumr-ag.com.au/product/baumr-ag-600w-450-x-250mm-mini-wood-lathe-turning-machine/)\
+[Manual](http://www.datastreamserver.com/manuals/TOLLATBMRAW06-manual.pdf) - At Baumr-AG\
+600W, Max workpiece size: 450mm long x 250mm wide, Face plate 145mm, Spindle Nose Taper/Thread: MT2/M33, 700/1000/1430/2000/2750 rotations/min.
 
 - Fisher CH-16N Drill Press\
 16mm chuck, Belt drive, 16 speeds, 162/250/300/366/433/458/516/608/658/683/1166/1291/1416/1833/2166/3000 ROM
 
 # Welders
 
-- UNiMIG Viper Mig-120
+- UNiMIG Viper Mig-120 Synergic\
+[Manual](https://www.unimig.com.au/wp-content/uploads/2019/11/VIPER-120-SYNERGIC-MIG-Manual.pdf) - At UNiMIG
 
-- Lincoln Electric Power Mig 180c
+- Lincoln Electric Power Mig 180c\
+[Manual](https://www.lincolnelectric.com/en/operators-manuals) - Lincoln Electric manual search (confirm exact number)\
+[Manual](https://www.manualslib.com/manual/1108573/Lincoln-Electric-Power-Mig-180c.html) - At ManualsLib
 
-- Gas\
+- Gas Bottles\
 Argon: 100%\
 Argon: >90%, Carbon Dioxide: 4-6%, Oxygen: 2-4%
 
