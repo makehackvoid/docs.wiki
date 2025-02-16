@@ -9,25 +9,30 @@ The following tools are located in the workshop.
 Currently set up in table saw mode.
 
 - Triton TSA001 Precision Power Saw\
-2400W, 4100 rpm, 16mm or 25mm Arbor\
+[Manual](https://www.tritontools.com/Helpers/GetImage.ashx?type=InstructionManual&size=&name=330175_MANUAL.PDF) - At Triton\
+[Manual](https://www.manualslib.com/manual/1102176/Triton-Tsa001.html) - At ManualsLib\
+2400W, 4100 rpm, 16mm or 25mm Arbor, 0-45° Bevel, Cut depth: 61mm @ 45°, 84mm @ 90°\
 Currently installed in the Triton 2000 Series Workcentre
 
 - Ozito CMG-403 Compound Mitre Saw\
 [Manual](https://device.report/m/da6f55be294b16fba500afcfdfda36abee4727f442be4ce662c9b3b172dda7d7) - At DeviceReport\
-1200W, 210mm blade (16mm bore), 45° left to 45° right, 45° bevel, 4200rpm (no load).
+1200W, 210mm blade, 16mm Arbor, 45° left to 45° right, 45° bevel, 4200rpm (no load).
 
 - Ozito CMS-1421 Compound Mitre Saw\
-210mm blade.
+[Manual](https://www.manualslib.com/products/Ozito-Cmsb-1421-13717481.html) - At ManualsLib\
+1200W, 210mm blade, 16mm Arbor, 45° left to 45° right, 45° bevel, 6000rpm (no load)
 
 - Ozito OZJS400A Jigsaw\
 [Manual](https://www.manualslib.com/manual/979648/Ozito-Ozjs400a.html) - At ManualsLib\
 400W, 18mm stroke, Bayonet blade fitting.
 
 - Ryobi C0J7510E CommandForce Orbital Action Jigsaw\
-750W, 500-3000/min
+[Manual](http://servicedocs.ttibrands.com.au/assets/Uploads/docs/COJ7510EB.pdf) - At TTI Brands\
+750W, 26mm stroke, Bayonet blade fitting, 500-3000/min
 
-- Hitachi C9 Circular Saw\
-2000W, 235mm, 5000 rev/min
+- Hitachi C9U2 Circular Saw\
+[Manual](https://www.manualslib.com/manual/1027898/Hitachi-C-9u2.html)\
+2000W, 235mm, 5000 rev/min, Cut depth: 65mm @ 45°, 86mm @ 90°
 
 - Ryobi HW-660 Circular Saw\
 1500W, 184mm, 5000 rev/min
