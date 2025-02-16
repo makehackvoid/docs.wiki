@@ -16,6 +16,9 @@ Currently installed in the Triton 2000 Series Workcentre
 [Manual](https://device.report/m/da6f55be294b16fba500afcfdfda36abee4727f442be4ce662c9b3b172dda7d7) - At DeviceReport\
 1200W, 210mm blade (16mm bore), 45° left to 45° right, 45° bevel, 4200rpm (no load).
 
+- Ozito CMS-1421 Compound Mitre Saw\
+210mm blade.
+
 - Ozito OZJS400A Jigsaw\
 [Manual](https://www.manualslib.com/manual/979648/Ozito-Ozjs400a.html) - At ManualsLib\
 400W, 18mm stroke, Bayonet blade fitting.
@@ -76,15 +79,41 @@ Currently set up in router mode with the Ryobi RRT1600 Router mounted in it.
 260W, 330-550m/min, 13 x 457mm belt
 
 - Taurus TTA-11241 Belt & Disc Sander\
-375W, 1450 rev/min, Table tilt: 0-45°, Belt tilt: 0-90°
+375W, 1450 rev/min, Table tilt: 0-45°, Belt tilt: 0-90°\
 Disc dia: 150mm, Belt Size: 914mm x 100mm
 
-# Angle Grinders
+# Grinders
+
+- Taurus TTA-10951 Bench Grinder\
+150W, Wheel size: 150 x 16 x 12.7mm, 2950 rev/min
+
+- Ryobi EMBS200 Bench Grinder\
+200W, 2800 rev/min
+
+- Sturdee 633 Bench Grinder\
+250W, Wheel size: 152mm (6"), 3000 rev/min
 
 - Bosch PWS 1000 Angle Grinder
 
 - Makita GA9000 Angle Grinder\
 2300W, 230mm disc, 6500 rev/min
+
+# Machine Tools
+
+- Baumr-AG BWL-06 Wood Lathe
+
+- Fisher CH-16N Drill Press\
+16mm chuck, Belt drive, 16 speeds, 162/250/300/366/433/458/516/608/658/683/1166/1291/1416/1833/2166/3000 ROM
+
+# Welders
+
+- UNiMIG Viper Mig-120
+
+- Lincoln Electric Power Mig 180c
+
+- Gas\
+Argon: 100%\
+Argon: >90%, Carbon Dioxide: 4-6%, Oxygen: 2-4%
 
 # Air Tools
 
@@ -110,4 +139,3 @@ On loan from Stuart Young.
 - Kreg jig\
 [Owners manual](https://github.com/makehackvoid/docs/blob/main/tools/kreg-jig-hd/files/KJHD_NA.pdf)\
 Used to make Kreg joints.
-
