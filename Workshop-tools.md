@@ -46,7 +46,7 @@ Cannot find an exact manual. Similar to the [BAS316](https://www.manualslib.com/
 **_Currently non-operational_** and tagged appropriately.
 
 - Carbatec SS-530C 21" Variable Speed Scroll Saw\
-[Product Details](https://www.carbatec.com.au/scroll-saw-21-old-code-ctex-21cec)
+[Product Details](https://www.carbatec.com.au/scroll-saw-21-old-code-ctex-21cec)\
 [Manual](https://www.carbatec.com.au/documents/ProductManuals/SS-400C-SS-530C-Scroll-Saw-Manual-for-web-Updated9Sept2024.pdf)
 
 - Ryobi RCO2300 Metal Cut-off machine\
