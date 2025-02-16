@@ -45,6 +45,10 @@ Cannot find an exact manual. Similar to the [BAS316](https://www.manualslib.com/
 250W, max 100mm throat height.\
 **_Currently non-operational_** and tagged appropriately.
 
+- Carbatec SS-530C 21" Variable Speed Scroll Saw\
+[Product Details](https://www.carbatec.com.au/scroll-saw-21-old-code-ctex-21cec)
+[Manual](https://www.carbatec.com.au/documents/ProductManuals/SS-400C-SS-530C-Scroll-Saw-Manual-for-web-Updated9Sept2024.pdf)
+
 - Ryobi RCO2300 Metal Cut-off machine\
 [Manual](https://github.com/makehackvoid/docs/blob/main/tools/ryobi/RCO2300%20-%20User%20Manual.pdf) - Local\
 [Manual](https://ttianz.widen.net/content/ebu5mr34mf/original/RCO2300---User-Manual.pdf?u=80nmdp&download=true) - At Ryobi Australia\
