@@ -4,7 +4,8 @@
 Software is installed on the PC next to the laser cutter. Link above provided for reference.\
 Max material size is 340mm x 225mm. Max cut size is 316mm x 216mm.\
 Recommended to use Laser Ply or Acrylic. For cutting, max thickness is 4mm. Will require multiple passes.\
-DO NOT adjust the laser power (current) knob, as this will shorten the life of the laser tube.
+**DO NOT** adjust the laser power (current) knob, as this will shorten the life of the laser tube.\
+_Make sure the exhaust fan is running when performing any cutting._
 
 - 3D Printer - Voxelabs Aquilla X2\
 [Manual](https://enfss.voxelab3dp.com/10000/software/d0e7ef9ce2588f3a87c4cae9c20aaf47.pdf)\
