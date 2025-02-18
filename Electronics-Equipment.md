@@ -43,7 +43,7 @@ A list of some of the test equipment at the space.
 **Details:** Analog Dual channel w/separate trigger, 40MHz.\
 **Assets:** [Manual](https://manual.kikusui.co.jp/C/COS5040_5041_E.pdf) - at Kikusui
 
-# Multimeters
+# Meters
 
 * HP3478A Desk Multimeter\
 **Details:** 300Vdc/Vac, 3A @ 250V, +-500Vpk Max, 4-wire resistance option, HP-IB/IEEE-488 support.\
@@ -57,6 +57,16 @@ A list of some of the test equipment at the space.
 
 * Digitech QM1323\
 **Details:** 500Vac/Vdc, 10A (Fused), Frequency/PWM, Temp (Thermocouple), Capacitance, Diode test
+
+* AMF Venner 7735 Digital Counter\
+[Reference](https://www.radiomuseum.org/r/venner_digital_counter_7735.html) - At RadioMuseum.org\
+**Details:** 50Mhz, 5 digit Nixie counter including frequency, period, B-C interval etc.
+
+* HP 5005A Signature Multimeter\
+**Assets:**\
+[Manual](https://archive.org/details/manual_5005A_OM_HP_EN/mode/2up) - At Archive.org\
+[Manual](https://www.keysight.com/au/en/assets/9018-02650/user-manuals/9018-02650.pdf) - At Keysight (requires Name/Email/Country)\
+**Details:** Can display digital "signatures" of logic circuits when running in fixed repeating loops/sequences, allowing comparison of working to non-working circuits. 
 
 # Function Generators
 
