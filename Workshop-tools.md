@@ -155,9 +155,9 @@ On loan from Stuart Young.
 [Manual](https://d2c5rvsfjg2eub.cloudfront.net/asset/208244749100/document_4m07l9j3dd70l53f77gr23616l/4260007_11016_001_SGP-300_SPK13.pdf) - At Ozito\
 Max flow: 450mL/min
 
-- USB Snake Scope N14207\
-[Product Background](https://pixcl.com/usb-snake-scope-oem-drivers/) - Company that used to supply drivers for similar devices. Beware of fake/compromised/bad drivers for Windows.\
-Resolution: 640x480, Uses PAC7302 driver.
+- USB Snake Scope N14207 (Otek 2808S clone)\
+[Product Background](https://pixcl.com/usb-snake-scope-oem-drivers/) - Company that used to supply drivers for similar devices. Beware of fake/compromised/bad drivers for Windows. Linux support since kernel V2.6\
+Resolution: Fixed 640x480 (30fps), 93cm Borescope length, min bend radius 4.5cm, uses PAC7302 driver.
 
 - ToolPRO 417964 Compression Test Kit\
 [Product Page](https://www.supercheapauto.com.au/p/toolpro-toolpro-compression-tester-kit-8-piece/417964.html) - At SuperCheap Auto\
