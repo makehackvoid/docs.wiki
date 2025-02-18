@@ -116,7 +116,7 @@ _**Requires supervision during use.**_
 600W, Max workpiece size: 450mm long x 250mm wide, Face plate 145mm, Spindle Nose Taper/Thread: MT2/M33, 700/1000/1430/2000/2750 rotations/min.
 
 - Fisher CH-16N Drill Press\
-16mm chuck, Belt drive, 16 speeds, 162/250/300/366/433/458/516/608/658/683/1166/1291/1416/1833/2166/3000 ROM
+16mm chuck, Belt drive, 16 speeds, 162/250/300/366/433/458/516/608/658/683/1166/1291/1416/1833/2166/3000 RPM
 
 # Welders
 
@@ -146,11 +146,22 @@ On loan from Stuart Young.
 50W, C1 nails (15-30mm), Narrow Crown staples (15-25mm).
 
 - Ozito HGN-2100 Heat Gun\
+[Manual](https://www.manualslib.com/manual/739501/Ozito-Hgn-2100.html) - At Manuals.Lib\
+[Manual](https://d2c5rvsfjg2eub.cloudfront.net/asset/208244749100/document_hrfn2jjgb908l0o5ib3fubha7o/4520101_11016_001_HGN_2100_SPK13.pdf) - At Ozito\
 2000W, 50-450°C/90-600°C
 
-- USB Snake Scope N14207
+- Ozito SGP-300 Electric Spray Gun\
+[Manual](https://www.manualslib.com/manual/883688/Ozito-Sgp-300.html) - At Manuals.Lib\
+[Manual](https://d2c5rvsfjg2eub.cloudfront.net/asset/208244749100/document_4m07l9j3dd70l53f77gr23616l/4260007_11016_001_SGP-300_SPK13.pdf) - At Ozito\
+Max flow: 450mL/min
 
-- ToolPRO 417964 Compression Test Kit
+- USB Snake Scope N14207\
+[Product Background](https://pixcl.com/usb-snake-scope-oem-drivers/) - Company that used to supply drivers for similar devices. Beware of fake/compromised/bad drivers for Windows.\
+Resolution: 640x480, Uses PAC7302 driver.
+
+- ToolPRO 417964 Compression Test Kit\
+[Product Page](https://www.supercheapauto.com.au/p/toolpro-toolpro-compression-tester-kit-8-piece/417964.html) - At SuperCheap Auto\
+Note: Not suitable for smaller engines.
 
 - Kreg jig\
 [Owners manual](https://github.com/makehackvoid/docs/blob/main/tools/kreg-jig-hd/files/KJHD_NA.pdf)\
