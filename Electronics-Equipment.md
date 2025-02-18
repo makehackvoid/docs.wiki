@@ -59,14 +59,14 @@ A list of some of the test equipment at the space.
 **Details:** 500Vac/Vdc, 10A (Fused), Frequency/PWM, Temp (Thermocouple), Capacitance, Diode test
 
 * AMF Venner 7735 Digital Counter\
-[Reference](https://www.radiomuseum.org/r/venner_digital_counter_7735.html) - At RadioMuseum.org\
-**Details:** 50Mhz, 5 digit Nixie counter including frequency, period, B-C interval etc.
+**Details:** 50Mhz, 5 digit Nixie counter including frequency, period, B-C interval etc.\
+**Assets:** [Reference](https://www.radiomuseum.org/r/venner_digital_counter_7735.html) - At RadioMuseum.org
 
 * HP 5005A Signature Multimeter\
+**Details:** Can display digital "signatures" of logic circuits when running in fixed repeating loops/sequences, allowing comparison of working to non-working circuits. \
 **Assets:**\
 [Manual](https://archive.org/details/manual_5005A_OM_HP_EN/mode/2up) - At Archive.org\
-[Manual](https://www.keysight.com/au/en/assets/9018-02650/user-manuals/9018-02650.pdf) - At Keysight (requires Name/Email/Country)\
-**Details:** Can display digital "signatures" of logic circuits when running in fixed repeating loops/sequences, allowing comparison of working to non-working circuits. 
+[Manual](https://www.keysight.com/au/en/assets/9018-02650/user-manuals/9018-02650.pdf) - At Keysight (requires Name/Email/Country)
 
 # Function Generators
 
