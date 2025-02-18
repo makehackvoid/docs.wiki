@@ -37,6 +37,15 @@ Currently installed in the Triton 2000 Series Workcentre
 - Ryobi HW-660 Circular Saw\
 1500W, 184mm, 5000 rev/min
 
+- Ryobi R18CS Circular Saw\
+Ryobi One+ Battery, 165mm, 4700 rev/min
+
+- Ryobi RRS1801 Reciprocating Saw\
+Ryobi One+ Battery, 0-3100 rev/min, blade needs replacing
+
+- Ryobi R18JS Jigsaw\
+Ryobi One+ Battery, 1100-3000 rev/min
+
 - Elektra Beckum BAS250G Bandsaw\
 Cannot find an exact manual. Similar to the [BAS316](https://www.manualslib.com/manual/661007/Elektra-Beckum-Bas-315.html) - At ManualsLib\
 250W, max 100mm throat height.\
@@ -140,6 +149,18 @@ Argon: >90%, Carbon Dioxide: 4-6%, Oxygen: 2-4%
 On loan from Stuart Young.
 
 # Miscellaneous
+
+- Ryobi R18ID3 Impact Driver\
+Ryobi One+ Battery, 0-3400 IPM, 6.35mm (1/4") socket driver
+
+- Ryobi R18AD Angle Drill\
+Ryobi One+ Battery, 0-1100 rev/min, 10mm chuck
+
+- Ryobi R18DDBL Drill Driver\
+Ryobi One+ Battery, 0-440/0-1700 rev/min, 13mm chuck
+
+- Ryobi CHV182 Hand Vacuum\
+Ryobi One+ Battery
 
 - Ozito NSG-5000 Brad Nailer & Stapler\
 [Manual](http://cdn2.blocksassets.com/assets/ozito/ozito-product-manuals/SSxgRoYdW0D3pYu/NSG-5000-Manual-Online.pdf) - At Ozito\
