@@ -19,12 +19,16 @@ A list of some of the test equipment at the space.
 **Note:** LED screen\
 **Assets:** [Manual](https://media.jaycar.com.au/product/resources/MP3842_manualMain_77889.pdf) - at Jaycar
 
-
-
 # Transformers
 
 * Tortech ISO-600ES 240Vac Isolation Transformer\
 **Details:** 240Vac 600VA. No earth pin connected on output.
+
+* ATCO OGTE140-2-SP01 Isolation Transformer\
+**Details:** 240Vac, 1000VA. RCD on output (local earth only).
+
+* Warbuton Franki W20 Variac Auto Transformer\
+**Details:** 240Vac @ 8A in (max), 0-280Vac out (~1900VA).
 
 * Arlec TF60932 240Vac to 115Vac Step-down Transformer\
 **Details:** Output of 115Vac @ 0.53A (61W max), No earth pin on 115Vac side.
