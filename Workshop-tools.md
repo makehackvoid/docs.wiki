@@ -89,6 +89,9 @@ Currently set up in router mode with the Ryobi RRT1600 Router mounted in it.
 - Ozito DSR-2000 Detail Sander\
 200W, 15k/min, 140 x 140 x 80mm pad size
 
+- Ryobi CCC180L Sander\
+Ryobi One+ Battery, 11k orbits/min, 140mm pad size
+
 - Ozito FSR-3000 Electric File Sander\
 260W, 330-550m/min, 13 x 457mm belt
 
