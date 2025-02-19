@@ -1,7 +1,8 @@
 - Laser Cutter using K40 Whisperer (40w)\
 [Software Download](https://www.scorchworks.com/K40whisperer/k40whisperer.html)\
-[Software reference Manual](https://www.scorchworks.com/K40whisperer/k40w_manual.html)\
-Software is installed on the PC next to the laser cutter. Link above provided for reference.\
+[Software Reference Manual](https://www.scorchworks.com/K40whisperer/k40w_manual.html)\
+[Useful Reference Website](https://k40.se/)\
+Software is installed on the PC next to the laser cutter. Link above is mainly provided for reference.\
 Max material size is 340mm x 225mm. Max cut size is 316mm x 216mm.\
 Recommended to use Laser Ply or Acrylic. For cutting, max thickness is 4mm. Will require multiple passes.\
 **DO NOT** adjust the laser power (current) knob, as this will shorten the life of the laser tube.\
