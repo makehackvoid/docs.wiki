@@ -3,11 +3,11 @@ A list of some of the test equipment at the space.
 # Power Supplies
 
 * GW Instek GPC-3030\
-**Details:** Dual output, 0-30V, 3A per channel. Separate 5V, 3A output. 195W max. Channels can be wired in serial/parallel to boost voltage/current output.\
+**Details:** Dual output, 0-30Vdc, 3A per channel. Separate 5V, 3A output. 195W max. Channels can be wired in serial/parallel to boost voltage/current output.\
 **Note:** Analog meters
 
 * PowerTech MP-3081\
-**Details:** Single output, 0-30V, 0-3A.\
+**Details:** Single output, 0-30Vdc, 0-3A.\
 **Note:** Analog meters
 
 * PowerTech MP-3090\
@@ -15,9 +15,14 @@ A list of some of the test equipment at the space.
 **Note:** Digital meters
 
 * PowerTech MP-3842\
-**Details:** Single output 0-36V, 0-5A. 81W max.\
+**Details:** Single output 0-36Vdc, 0-5A. 81W max.\
 **Note:** LED screen\
 **Assets:** [Manual](https://media.jaycar.com.au/product/resources/MP3842_manualMain_77889.pdf) - at Jaycar
+
+* Ruideng DP30V5A DC to DC Adjustable Voltage/Current Module\
+**Details:** Single output 0-30Vdc, 0-5A. Takes DC input (33Vdc max), so requires a separate power supply/power brick for AC operation. For stable output, input voltage must be at least 1.1 times the output voltage.\
+Donated by Stuart Young.\
+**Assets:** [Module Manual](https://www.manualslib.com/manual/1636460/Rd-Dp30v5a.html)
 
 # Transformers
 
