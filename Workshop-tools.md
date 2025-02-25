@@ -1,5 +1,4 @@
-
-The following tools are located in the workshop.
+Tools located in the workshop at the space.
 
 # Saws
 
