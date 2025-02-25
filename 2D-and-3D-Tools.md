@@ -5,7 +5,7 @@ Laser cutters and 3D printers at the space.
 [Software Reference Manual](https://www.scorchworks.com/K40whisperer/k40w_manual.html)\
 [Useful Reference Website](https://k40.se/)\
 Software is installed on the PC next to the laser cutter. Link above is mainly provided for reference.\
-Max material size is 340mm x 225mm. Max cut size is 316mm x 216mm.\
+Max material size is 359mm x 227mm. Max cut size is 316mm x 216mm. x=0 is 26mm from left., y=0 is 2-3mm outside the material area.\
 Recommended to use Laser Ply or Acrylic. For cutting, max thickness is 4mm. Will require multiple passes.\
 **DO NOT** adjust the laser power (current) knob, as this will shorten the life of the laser tube.\
 _Make sure the exhaust fan is running when performing any cutting._
