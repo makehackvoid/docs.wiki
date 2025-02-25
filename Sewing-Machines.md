@@ -1,3 +1,4 @@
+Sewing machines at the space.
 
 * Sterling MD17329 Sewing Machine\
 **Details:** Standard domestic sewing machine\
