@@ -39,6 +39,9 @@ Currently installed in the Triton 2000 Series Workcentre
 - Ryobi R18CS Circular Saw\
 Ryobi One+ Battery, 165mm, 4700 rev/min
 
+DualSaw CS650 Pro Renovator Saw\
+Dual Counter-rotating blades. 1500W, 160mm, 4200 rpm, 45mm cut depth.
+
 - Ryobi RRS1801 Reciprocating Saw\
 Ryobi One+ Battery, 0-3100 rev/min, blade needs replacing
 
@@ -140,7 +143,8 @@ _**Requires supervision during use.**_
 
 - Gas Bottles\
 Argon: 100%\
-Argon: >90%, Carbon Dioxide: 4-6%, Oxygen: 2-4%
+Argon: >90%, Carbon Dioxide: 4-6%, Oxygen: 2-4%\
+Note: Gas usage is a separate cost to membership. This is best discussed directly with someone on the Committee.
 
 # Air Tools
 
@@ -151,6 +155,9 @@ Argon: >90%, Carbon Dioxide: 4-6%, Oxygen: 2-4%
 On loan from Stuart Young.
 
 # Miscellaneous
+
+- Bosch PMF180E Multitool\
+Oscillating Head Multitool, 180W, 15k-21k osc/min
 
 - Ryobi R18ID3 Impact Driver\
 Ryobi One+ Battery, 0-3400 IPM, 6.35mm (1/4") socket driver
@@ -168,10 +175,20 @@ Ryobi One+ Battery
 [Manual](http://cdn2.blocksassets.com/assets/ozito/ozito-product-manuals/SSxgRoYdW0D3pYu/NSG-5000-Manual-Online.pdf) - At Ozito\
 50W, C1 nails (15-30mm), Narrow Crown staples (15-25mm).
 
+- Ryobi CNS180L BraD Nailer & Stapler\
+19-32MM 18G Brad nails / 6-14MM T50 Staples, 40 shots/min, Ryobi One+ battery.\
+T50 staples in 6, 8, 10 and 12mm lengths are on hand.
+
 - Ozito HGN-2100 Heat Gun\
 [Manual](https://www.manualslib.com/manual/739501/Ozito-Hgn-2100.html) - At Manuals.Lib\
 [Manual](https://d2c5rvsfjg2eub.cloudfront.net/asset/208244749100/document_hrfn2jjgb908l0o5ib3fubha7o/4520101_11016_001_HGN_2100_SPK13.pdf) - At Ozito\
 2000W, 50-450°C/90-600°C
+
+- XU1 XHG-502 Heat Gun\
+2000W, 300°C/600°C max
+
+- C&Y Heat Sealing Iron I 503\
+Heat Sealing Iron, Adjustable Temp (~230°C Max)
 
 - Ozito SGP-300 Electric Spray Gun\
 [Manual](https://www.manualslib.com/manual/883688/Ozito-Sgp-300.html) - At Manuals.Lib\
