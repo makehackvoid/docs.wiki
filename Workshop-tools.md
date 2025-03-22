@@ -39,7 +39,7 @@ Currently installed in the Triton 2000 Series Workcentre
 - Ryobi R18CS Circular Saw\
 Ryobi One+ Battery, 165mm, 4700 rev/min
 
-DualSaw CS650 Pro Renovator Saw\
+- DualSaw CS650 Pro Renovator Saw\
 Dual Counter-rotating blades. 1500W, 160mm, 4200 rpm, 45mm cut depth.
 
 - Ryobi RRS1801 Reciprocating Saw\
