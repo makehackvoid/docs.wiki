@@ -206,3 +206,7 @@ Note: Not suitable for smaller engines.
 - Kreg jig\
 [Owners manual](https://github.com/makehackvoid/docs/blob/main/tools/kreg-jig-hd/files/KJHD_NA.pdf)\
 Used to make Kreg joints.
+
+- Various hot glue guns\
+4x Small, suit 7mm sticks\
+1x Medium, suit 12mm sticks
