@@ -1,37 +1,47 @@
 Laser cutters, 3D printers and associated equipment at the space.
 
-- Laser Cutter using K40 Whisperer (40w)\
-[Software Download](https://www.scorchworks.com/K40whisperer/k40whisperer.html) - At Scorchworks\
-[Software Reference Manual](https://www.scorchworks.com/K40whisperer/k40w_manual.html) - At Scorchworks\
-[Useful Reference Website](https://k40.se/) - K40 laser FAQ @ K40.se\
+## Laser Cutter using K40 Whisperer (40w)
+
+✅ **OPERATIONAL**
+
+> [!IMPORTANT]
+> **DO NOT** adjust the laser power (current) knob, as this will shorten the life of the laser tube.
+
 Software is installed on the PC next to the laser cutter. Link above is mainly provided for reference.\
 Max material size is 359mm x 227mm. Max cut size is 316mm x 216mm. x=0 is 26mm from left., y=0 is 2-3mm outside the material area.\
 Recommended to use Laser Ply or Acrylic. For cutting, max thickness is 4mm. Will require multiple passes.\
-**DO NOT** adjust the laser power (current) knob, as this will shorten the life of the laser tube.\
+
 _Make sure the exhaust fan is running when performing any cutting._
 
-- 3D Printer - Voxelabs Aquilla X2\
+### Resources
+
+[Software Download](https://www.scorchworks.com/K40whisperer/k40whisperer.html) - At Scorchworks\
+[Software Reference Manual](https://www.scorchworks.com/K40whisperer/k40w_manual.html) - At Scorchworks\
+[Useful Reference Website](https://k40.se/) - K40 laser FAQ @ K40.se\
+
+
+## 3D Printer - Voxelabs Aquilla X2
 [Manual](https://enfss.voxelab3dp.com/10000/software/d0e7ef9ce2588f3a87c4cae9c20aaf47.pdf) - At Cocoon\
 Currently not operational (needs tuning after e-step settings were recently corrected).\
 Nozzle: 0.4mm. Filament: 1.75mm PLA. Print volume of 220 x 220 x 250mm. No enclosure. Has been upgraded with a magnetic build plate.\
 Cura on the PC next to the laser cutter has been set up with a suitable profile.
 
-- 3D Printer - Cocoon Create ModelMaker\
+## 3D Printer - Cocoon Create ModelMaker
 [Manuals and Guides](https://support.cocoonproducts.com.au/hc/en-au/sections/360000182955-Cocoon-Create-Model-Maker-3D-Printer) - At Cocoon\
 Nozzle: 0.4mm. Filament: 1.75mm PLA. Print volume of 120 x 135 x 100mm. No enclosure. Magnetic build plate.\
 Cura on the PC next to the laser cutter has been set up with a suitable profile.
 
-- 3D Printer - Lulzbot Taz 5\
+## 3D Printer - Lulzbot Taz 5\
 [Manual](https://download.lulzbot.com/TAZ/5.0.1/documentation/Manual/Manual.pdf) - At Lulzbot\
 [Quick Start Guide](https://download.lulzbot.com/TAZ/5.0.1/documentation/Quick_Start_Guide/final/quick_start_guide.pdf) - At Lulzbot\
 Currently not operational (needs tuning and a general service, plus construction of an enclosure).\
 Nozzle: 0.5mm. Filament: 3mm PLA/ABS. Print volume of 298 x 275 x 250mm. No enclosure (currently). PEI build plate.\
 Cura on the PC next to the laser cutter has been set up with a suitable profile.
 
-- 3D Pen - Cocoon Create 3D Pen\
+## 3D Pen - Cocoon Create 3D Pen\
 [Manual and Getting Started](https://support.cocoonproducts.com.au/hc/en-au/sections/360000183235-Cocoon-Create-3D-Pen) - At Cocoon\
 Nozzle: 0.7mm. Filament: 1.75mm PLA/ABS. Hand-held operation.
 
-- Sunbeam VAC440 FoodSaver Vacuum packaging system\
+## Sunbeam VAC440 FoodSaver Vacuum packaging system\
 [Instruction Booklet](https://www.manualslib.com/manual/583928/Sunbeam-Foodsaver-Vac440.html) - at Manuals.Lib\
 Used for sealing filament up with desiccant after drying so it stays dry. 28mm and 22mm wide plastic continuous pouch material available.
