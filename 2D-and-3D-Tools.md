@@ -22,6 +22,12 @@ _Make sure the exhaust fan is running when performing any cutting._
 
 # 3D Printers 
 
+## Creality CR-10S Pro V2
+
+**Status**: ✅ OPERATIONAL
+
+### Resources
+
 ## Voxelabs Aquilla X2
 
 **Status**: ✅ OPERATIONAL
