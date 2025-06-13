@@ -20,7 +20,9 @@ _Make sure the exhaust fan is running when performing any cutting._
  - [Useful Reference Website](https://k40.se/) - K40 laser FAQ @ K40.se
 
 
-## 3D Printer - Voxelabs Aquilla X2
+# 3D Printers 
+
+## Voxelabs Aquilla X2
 
 **Status**: ✅ OPERATIONAL
 
@@ -31,7 +33,7 @@ Cura on the PC next to the laser cutter has been set up with a suitable profile.
 
  - [Manual](https://enfss.voxelab3dp.com/10000/software/d0e7ef9ce2588f3a87c4cae9c20aaf47.pdf) - At Cocoon
 
-## 3D Printer - Cocoon Create ModelMaker
+## Cocoon Create ModelMaker
 
 **Status**: ✅ OPERATIONAL
 
@@ -42,7 +44,7 @@ Cura on the PC next to the laser cutter has been set up with a suitable profile.
 
  - [Manuals and Guides](https://support.cocoonproducts.com.au/hc/en-au/sections/360000182955-Cocoon-Create-Model-Maker-3D-Printer) - At Cocoon
 
-## 3D Printer - Lulzbot Taz 5
+## Lulzbot Taz 5
 
 **Status**: ❌ NOT OPERATIONAL
 
@@ -54,7 +56,7 @@ Currently not operational (needs tuning and a general service, plus construction
 Nozzle: 0.5mm. Filament: 3mm PLA/ABS. Print volume of 298 x 275 x 250mm. No enclosure (currently). PEI build plate.\
 Cura on the PC next to the laser cutter has been set up with a suitable profile.
 
-## 3D Pen - Cocoon Create 3D Pen
+## Cocoon Create 3D Pen
 
 Nozzle: 0.7mm. Filament: 1.75mm PLA/ABS. Hand-held operation.
 
