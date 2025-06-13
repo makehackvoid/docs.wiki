@@ -1,6 +1,8 @@
 Laser cutters, 3D printers and associated equipment at the space.
 
-## Laser Cutter using K40 Whisperer (40w)
+# Laser cutter and other CNC
+
+## K40 Whisperer (40w)
 
 **Status**: ✅ OPERATIONAL
 
