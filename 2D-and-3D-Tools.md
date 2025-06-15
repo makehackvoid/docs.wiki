@@ -6,14 +6,25 @@ Laser cutters, 3D printers and associated equipment at the space.
 
 **Status**: ✅ OPERATIONAL
 
-> [!IMPORTANT]
+> [!CAUTION]
 > **DO NOT** adjust the laser power (current) knob, as this will shorten the life of the laser tube.
 
-Software is installed on the PC next to the laser cutter. Link above is mainly provided for reference.\
-Max material size is 359mm x 227mm. Max cut size is 316mm x 216mm. x=0 is 26mm from left., y=0 is 2-3mm outside the material area.\
-Recommended to use Laser Ply or Acrylic. For cutting, max thickness is 4mm. Will require multiple passes.
+### Usage
 
-_Make sure the exhaust fan is running when performing any cutting._
+> [!IMPORTANT]
+> _Make sure the exhaust fan is running when performing any cutting._
+
+Software is installed on the PC next to the laser cutter.
+
+### Bed geometry
+
+Max material size is 359mm x 227mm. Max cut size is 316mm x 216mm. x=0 is 26mm from left., y=0 is 2-3mm outside the material area.
+
+### Material
+
+Recommended to use Laser Ply or Acrylic
+
+For cutting, max thickness is 4mm. Will require multiple passes.
 
 ### Resources
 
@@ -27,6 +38,8 @@ _Make sure the exhaust fan is running when performing any cutting._
 ## Creality CR-10S Pro V2
 
 **Status**: ✅ OPERATIONAL
+
+Cura profile: Creality CR-10S Pro
 
 ### Resources
 
