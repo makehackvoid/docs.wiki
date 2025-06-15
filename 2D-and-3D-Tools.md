@@ -39,6 +39,8 @@ For cutting, max thickness is 4mm. Will require multiple passes.
 
 **Status**: ✅ OPERATIONAL
 
+Nozzle: 0.4mm
+
 Cura profile: Creality CR-10S Pro
 
 ### Resources
