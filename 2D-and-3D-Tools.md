@@ -41,7 +41,18 @@ For cutting, max thickness is 4mm. Will require multiple passes.
 
 Nozzle: 0.4mm
 
+
 Cura profile: Creality CR-10S Pro
+
+
+### (Advanced) 
+
+```
+G28 ;Home
+G29 ;Auto bed Level
+M500 ; save mesh to eeprom
+M420 S1 ;Save and use mesh
+```
 
 ### Resources
 
