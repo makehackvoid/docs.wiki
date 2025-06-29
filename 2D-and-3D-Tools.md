@@ -58,9 +58,15 @@ M420 S1 ;Save and use mesh
 
 ## Voxelabs Aquilla X2
 
-**Status**: ✅ OPERATIONAL
+<dl>
+<dt>Status</dt><dd>✅ OPERATIONAL</dd>
+<dt>Nozzle</dt><dd>0.4mm</dd>
+<dt>Filament</dt><dd>1.75mm PLA</dd>
+<dt>Print volume</dt><dd>220x220x250mm</dd>
+<dt>Cura profile</dt><dd>Creality Ender-3/Ender-3 v2</dd>
+</dl>
 
-Nozzle: 0.4mm. Filament: 1.75mm PLA. Print volume of 220 x 220 x 250mm. No enclosure. Has been upgraded with a magnetic build plate.\
+No enclosure. Has been upgraded with a magnetic build plate.\
 Cura on the PC next to the laser cutter has been set up with a suitable profile.
 
 ### Resources
