@@ -58,6 +58,10 @@ M420 S1 ;Save and use mesh
 
 ## Voxelabs Aquilla X2
 
+
+> [!IMPORTANT]
+> _Printer uses Cura profile with bed reduced to 220x220x250mm_
+
 <dl>
 <dt>Status</dt><dd>✅ OPERATIONAL</dd>
 <dt>Nozzle</dt><dd>0.4mm</dd>
