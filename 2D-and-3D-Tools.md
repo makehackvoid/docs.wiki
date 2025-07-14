@@ -75,7 +75,7 @@ M420 S1 ;Save and use mesh
 <dt>Cura profile</dt><dd>Creality Ender-3/Ender-3 v2</dd>
 </dl>
 
-No enclosure. Has been upgraded with a magnetic build plate.\
+No enclosure. Has been upgraded with a magnetic build plate, and bed springs replaced by rubber mounts.\
 Cura on the PC next to the laser cutter has been set up with a suitable profile.
 
 ### Resources
