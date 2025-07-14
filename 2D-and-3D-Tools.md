@@ -80,7 +80,7 @@ Cura on the PC next to the laser cutter has been set up with a suitable profile.
 
 ### Resources
 
- - [Manual](https://enfss.voxelab3dp.com/10000/software/d0e7ef9ce2588f3a87c4cae9c20aaf47.pdf) - At Cocoon
+ - [Manual](https://enfss.voxelab3dp.com/10000/software/d0e7ef9ce2588f3a87c4cae9c20aaf47.pdf) - At Voxelabs
 
 ## Cocoon Create ModelMaker
 
