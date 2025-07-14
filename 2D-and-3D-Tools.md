@@ -2,7 +2,7 @@ Laser cutters, 3D printers and associated equipment at the space.
 
 # Laser cutter and other CNC
 
-## K40 Whisperer (40w)
+## K40 Laser Cutter (40w)
 
 **Status**: ✅ OPERATIONAL
 
@@ -14,17 +14,33 @@ Laser cutters, 3D printers and associated equipment at the space.
 > [!IMPORTANT]
 > _Make sure the exhaust fan is running when performing any cutting._
 
-Software is installed on the PC next to the laser cutter.
+The fan does not need to be running very fast. At full speed, it will drag any loose items into the vent (eg: cut parts, small pieces of material, etc).
+
+K40 Whisperer software is installed on the PC next to the laser cutter.
+
+Usually recommended to raise the height of the material off the bed by 1-3mm (optimal focus point), depending on material thickness.
 
 ### Bed geometry
 
-Max material size is 359mm x 227mm. Max cut size is 316mm x 216mm. x=0 is 26mm from left., y=0 is 2-3mm outside the material area.
+Max material size is 359mm x 227mm. Max cut size is 316mm x 216mm. x=0 is 26mm from left, y=0 is 2-3mm outside the material area.
 
 ### Material
 
 Recommended to use Laser Ply or Acrylic
 
-For cutting, max thickness is 4mm. Will require multiple passes.
+For cutting, max material thickness is 4mm. Will require multiple passes.
+
+### Notes
+
+When using SVG:
+* Make sure you reduce the canvas size of your SVG file to match the object size.
+* Make note of the DPI you are using, as it most likely will be required on import.
+
+When using DXF:
+* Make sure your DXF file is ONLY the geometry of the part (no dimensions, etc).
+* Software cuts outside edges first, which can lead to the part dropping out of the material and losing registration for inside cuts.
+    * Better here to use or convert the file to SVG. Make all inside cut lines Blue (`Vector Engrave`), and all outside cuts Red (`Vector Cut`). Change the cut speed for `Vector Engrave` down to match the cut speed of `Vector Cut`. Do all the `Vector Engrave` operations first to do all the interior features till they have cut through. You can then do the outside `Vector Cut` operations to cut the outside of the part(s). This ensures the material does not move and does not require loading multiple documents (and possibly needing to manually align them).
+
 
 ### Resources
 
