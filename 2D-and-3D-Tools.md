@@ -102,7 +102,7 @@ Cura on the PC next to the laser cutter has been set up with a suitable profile.
 
 **Status**: ✅ OPERATIONAL
 
-Nozzle: 0.4mm. Filament: 1.75mm PLA. Print volume of 120 x 135 x 100mm. No enclosure. Magnetic build plate.\
+Nozzle: 0.4mm. Filament: 1.75mm PLA. Print volume of 120 x 135 x 100mm. No enclosure. No heated bed. Magnetic build plate.\
 Cura on the PC next to the laser cutter has been set up with a suitable profile.
 
 ### Resources
