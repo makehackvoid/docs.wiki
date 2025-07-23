@@ -64,7 +64,7 @@ When using DXF:
 
 * Under **Support** (when enabled) change the default `Support Overhang Angle` to `46°`. This will stop Cura generating supports for 45 degree fillets and edges. The printer should be able to do 50° overhangs with 0.2mm layer heights, if not larger (actual value depends on layer height to layer width ratio).
 * Under **Build Plate Adhesion**, if using `Skirt`, change `Skirt Height` to `1`.
-** The skirt prints first 10mm beyond the edge of the print. This will allow you to see if the plastic is adhering to the bed properly before the first layer of your object(s) start printing.
+    * The skirt prints first 10mm (adjustable) beyond the edge of the print. This will allow you to see if the plastic is adhering to the bed properly before the first layer of your object(s) start printing.
 
 ### (Advanced) 
 
