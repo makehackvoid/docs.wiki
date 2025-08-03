@@ -84,14 +84,14 @@ M420 S1 ;Save and use mesh
 > _Printer uses Cura profile with bed reduced to 220x220x250mm_
 
 <dl>
-<dt>Status</dt><dd>❌ NOT OPERATIONAL</dd>
+<dt>Status</dt><dd>❌ NOT OPERATIONAL - Being upgraded</dd>
 <dt>Nozzle</dt><dd>0.4mm</dd>
 <dt>Filament</dt><dd>1.75mm PLA</dd>
 <dt>Print volume</dt><dd>220x220x250mm</dd>
 <dt>Cura profile</dt><dd>Creality Ender-3/Ender-3 v2</dd>
 </dl>
 
-No enclosure. Has been upgraded with a magnetic build plate, and bed springs replaced by rubber mounts.\
+No enclosure. Has been upgraded with a magnetic build plate, bed springs replaced by rubber mounts, and bed leveling sensor.\
 Cura on the PC next to the laser cutter has been set up with a suitable profile.
 
 ### Resources
