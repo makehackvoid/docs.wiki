@@ -84,7 +84,7 @@ M420 S1 ;Save and use mesh
 > _Printer uses Cura profile with bed reduced to 220x220x250mm_
 
 <dl>
-<dt>Status</dt><dd>✅ OPERATIONAL</dd>
+<dt>Status</dt><dd>❌ NOT OPERATIONAL</dd>
 <dt>Nozzle</dt><dd>0.4mm</dd>
 <dt>Filament</dt><dd>1.75mm PLA</dd>
 <dt>Print volume</dt><dd>220x220x250mm</dd>
