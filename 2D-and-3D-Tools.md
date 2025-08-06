@@ -91,10 +91,15 @@ M420 S1 ;Save and use mesh
 <dt>Cura profile</dt><dd>Creality Ender-3/Ender-3 v2</dd>
 </dl>
 
-No enclosure. Has been upgraded with Marlin v2.1.3-b3 firmware, a magnetic build plate, bed springs replaced by rubber mounts, and a bed leveling sensor.\
-Cura on the PC next to the laser cutter has been set up with a suitable profile.
+No enclosure. Marlin v2.1.3-b3 firmware. Magnetic build plate. Bed springs replaced by rubber mounts. 3DTouch bed leveling sensor.\
+Cura on the PC next to the laser cutter has been set up with a suitable profile (TBC).
 
-### Note: Will require default profile Start G-code to be updated to support bed leveling. TBC.
+### Upgrade Notes
+- Upgraded to Marlin v2.1.3-b3 with Marlin UI on the display.
+- Will require default profile Start G-code to be updated to support bed leveling (TBC).
+- Updated build volume.
+- Software configured for max movement in X/Y (larger than bed) to allow for better bed leveling due to probe offset.
+- Enabled support for M600 filament changing during prints.
 
 ### Resources
 
