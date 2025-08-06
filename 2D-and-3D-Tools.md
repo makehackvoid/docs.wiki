@@ -84,15 +84,17 @@ M420 S1 ;Save and use mesh
 > _Printer uses Cura profile with bed reduced to 220x220x250mm_
 
 <dl>
-<dt>Status</dt><dd>❌ NOT OPERATIONAL - Being upgraded</dd>
+<dt>Status</dt><dd>❌ NOT OPERATIONAL - Being tested after firmware update</dd>
 <dt>Nozzle</dt><dd>0.4mm</dd>
 <dt>Filament</dt><dd>1.75mm PLA</dd>
-<dt>Print volume</dt><dd>220x220x250mm</dd>
+<dt>Print volume</dt><dd>225x225x250mm</dd>
 <dt>Cura profile</dt><dd>Creality Ender-3/Ender-3 v2</dd>
 </dl>
 
-No enclosure. Has been upgraded with a magnetic build plate, bed springs replaced by rubber mounts, and bed leveling sensor.\
+No enclosure. Has been upgraded with Marlin v2.1.3-b3 firmware, a magnetic build plate, bed springs replaced by rubber mounts, and a bed leveling sensor.\
 Cura on the PC next to the laser cutter has been set up with a suitable profile.
+
+### Note: Will require default profile Start G-code to be updated to support bed leveling. TBC.
 
 ### Resources
 
