@@ -101,7 +101,7 @@ M420 S1 ;Save and use mesh
 ```
 ; MHV Aquila X2 Custom Start G-code
 G90 ; Absolute positioning
-G28 ;
+G28 ; Home
 G29 ; Auto bed Level
 M500 ; Save mesh to eeprom
 M420 S1 ; Save and use mesh
