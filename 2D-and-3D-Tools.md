@@ -173,14 +173,11 @@ Cura on the PC next to the laser cutter has been set up with a suitable profile 
 
 ### Upgrade Notes
 - Upgraded to Marlin v2.1.3-b3 with Marlin UI on the display.
-- Will require default profile Start G-code to be updated to support bed leveling (TBC).
-- Updated build volume.
-- Software configured for max movement in X/Y (larger than bed) to allow for better bed leveling due to probe offset.
 - Enabled support for M600 filament changing during prints.
 
 ### Resources
 
- - [Manual](https://enfss.voxelab3dp.com/10000/software/d0e7ef9ce2588f3a87c4cae9c20aaf47.pdf) - At Voxelabs
+ - [Manual](https://enfss.voxelab3dp.com/10000/software/d0e7ef9ce2588f3a87c4cae9c20aaf47.pdf) - At Voxelabs (broken link)
 
 ## Cocoon Create ModelMaker
 
