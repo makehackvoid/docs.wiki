@@ -79,17 +79,94 @@ M420 S1 ;Save and use mesh
 
 ## Voxelabs Aquilla X2
 
-
 > [!IMPORTANT]
-> _Printer uses Cura profile with bed reduced to 220x220x250mm_
+> _Printer uses a modified Cura Ender 3 V2 profile with reduced bed size and changed start/end G-code_
 
 <dl>
-<dt>Status</dt><dd>❌ NOT OPERATIONAL - Being tested after firmware update</dd>
+<dt>Status</dt><dd>✅ OPERATIONAL</dd>
 <dt>Nozzle</dt><dd>0.4mm</dd>
 <dt>Filament</dt><dd>1.75mm PLA</dd>
 <dt>Print volume</dt><dd>225x225x250mm</dd>
-<dt>Cura profile</dt><dd>Creality Ender-3/Ender-3 v2</dd>
+<dt>Cura profile</dt><dd>Use "Creality Ender-3/Ender-3 v2" as a base, edit as below, then rename as "MHV Aquila X2"</dd>
 </dl>
+
+### Profile changes
+
+**X (Width):** 225 mm
+
+**Y (Depth):** 225 mm
+
+**Start G-Code**
+
+```
+; MHV Aquila X2 Custom Start G-code
+G90 ; Absolute positioning
+G28 X Y ; Home X and Y
+G29 ; Auto bed Level
+M500 ; Save mesh to eeprom
+M420 S1 ; Save and use mesh
+G92 E0 ; Reset Extruder
+G1 Z4.0 F3000 ; Move Z up 4mm
+G1 E0.4 ; Prime the extruder
+G92 E0 ; Reset Extruder
+G1 X1.1 Y20 X0.28 F5000 ; Move to first prime line start
+G1 X1.1 Y80 Z0.28 F1500 E10 ; Draw first prime line
+G1 X1.4 Y80 Z0.28 F5000 E10 ; Move to second prime line
+G1 X1.4 Y20 Z0.28 F1500 E10 ; Draw second prime line
+G92 E0 ; Reset extruder
+G1 Z2.0 F3000 ; Move Z up 2mm
+G1 X5 Y20 Z0.3 F5000.0 ; Move over to prevent blob squish
+```
+
+**Stop G-Code**
+
+```
+; MHV Aquila X2 Custom End G-Code
+G91 ; Relative positioning
+G1 E-2 F2700 ; Retract 2mm
+G1 E-2 Z0.2 F1600 ; Retract 2mm and move Z up 0.2mm
+G1 X5 Y5 F3000 ; Wipe out
+G1 Z10 ; Raise Z up 10mm
+G90 ; Absolute positioning
+G1 X0 Y{machine_depth} ; Present bed forwards
+M106 S0 ; Fan off
+M104 S0 ; Hotend off
+M140 S0 ; Bed off
+M84 X Y E ; Disable all steppers but Z
+```
+
+### Advanced settings
+
+**General settings:**
+- Add Machine Prefix to job name: Unticked
+
+### Changes for "Standard Quality" settings:
+
+**Walls:**
+- Wall Thickness: 1.2mm
+- Wall Ordering: Outside to Inside
+- Z Seam Alignment: Sharpest Corner
+
+**Top/Bottom:**
+- Top/Bottom Thickness: 1.2mm
+
+**Infill:**
+- Connect Infill Lines: Ticked
+
+**Travel:**
+- Retract at Layer Change: Ticked
+- Travel Avoid Distance: 1mm
+
+**Support:**
+- Support Structure: Tree
+- Support Placement: Touching Buildplate
+- Support Overhang Angle: 48
+
+**Build Plate Adhesion:**
+- Build Plate Adhesion Type: Skirt
+- Skirt Height: 1
+- Skirt Distance: 5
+- Skirt/Brim Minimum Length: 200
 
 No enclosure. Marlin v2.1.3-b3 firmware. Magnetic build plate. Bed springs replaced by rubber mounts. 3DTouch bed leveling sensor.\
 Cura on the PC next to the laser cutter has been set up with a suitable profile (TBC).
