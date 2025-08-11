@@ -2,7 +2,8 @@
 
 Steps to build Marlin from source.
 
-1. Clone a copy of the Marlin repo.
+0. Install a copy of git.
+1. Clone a copy of the Marlin repo using git.
     - Note that you want to choose a suitable matching (or later) branch compared to the last build.
     - When Marlin boots, the display lists the current version installed.
 2. Install Docker-Desktop 2.3 or later.
@@ -22,6 +23,8 @@ Steps to build Marlin from source.
 Resulting firmware will be built into the file `.pio/build/[board_name]/firmware.bin`, where `[board_name]` is the motherboard name defined in `Marlin/Configuration.h` and in `platformio.ini` (should be the same and match the hardware you are building).
 
 # Links
+
+Git for Windows: https://gitforwindows.org/
 
 Main Marlin repo: https://github.com/MarlinFirmware/Marlin/
 
