@@ -160,13 +160,20 @@ M84 X Y E ; Disable all steppers but Z
 **Support:**
 - Support Structure: Tree
 - Support Placement: Touching Buildplate
-- Support Overhang Angle: 48
+- Support Overhang Angle: 48°
 
 **Build Plate Adhesion:**
 - Build Plate Adhesion Type: Skirt
 - Skirt Height: 1
 - Skirt Distance: 5
 - Skirt/Brim Minimum Length: 200
+
+**Materials:**
+These need to be set per material, after selecting.
+
+- eSun PLA+:
+    - Temp: 218-220°C
+    - Retraction: 5mm
 
 No enclosure. Marlin v2.1.3-b3 firmware. Magnetic build plate. Bed springs replaced by rubber mounts. 3DTouch bed leveling sensor.\
 Cura on the PC next to the laser cutter has been set up with a suitable profile (TBC).
