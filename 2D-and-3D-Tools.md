@@ -32,14 +32,23 @@ For cutting, max material thickness is 4mm. Will require multiple passes.
 
 ### Notes
 
+Firstly, note that the laser cutter is really good at making lines (straight or curved, cutting or engraving) and not so great at engraving filled areas. As such, keep this in mind when creating your artwork. When doing cuts, you want to keep in mind the order of operations. Central areas usually need to be cut out first, with outside cuts done later (eg: if you're cutting out the letter O, you want to cut out the center part first before doing the outside). This can be achieved by using SVG as your file format and colouring one set of your operations in BLUE, with the rest in BLACK. If you're using DXF, it may be worth importing the file into Inkscape and then exporting it as an SVG.
+
 When using SVG:
-* Make sure you reduce the canvas size of your SVG file to match the object size.
-* Make note of the DPI you are using, as it most likely will be required on import.
+* Make sure you reduce the canvas size of your SVG file to match the object size. If the canvas is larger, you will not be able to move the object around on the laser cutter to match your material.
+* Where possible, set your measurements and canvas size to mm, rather than pixels/DPI.
+* If using pixels/DPI, make note of the DPI you are using, as it most likely will be required on import.
+* Colour key:
+    * RED - Vector Cut (line cutting).
+    * BLUE - Vector Engrave (line engraving). Can also be used to cut if you slow down the engrave speed in K40 Whisperer (good for ordering your cuts).
+    * BLACK - Raster Engrave (area engraving). Should be used for small areas if possible. Large areas can end up with issues due to alignment and/or laser power.
+    * Note: All colours should be at full intensity, except possibly BLACK (for dithering).
 
 When using DXF:
 * Make sure your DXF file is ONLY the geometry of the part (no dimensions, etc).
+* DXF handling treats all lines as Vector Cuts, since it cannot process colour information.
 * Software cuts outside edges first, which can lead to the part dropping out of the material and losing registration for inside cuts.
-    * Better here to use or convert the file to SVG. Make all inside cut lines Blue (`Vector Engrave`), and all outside cuts Red (`Vector Cut`). Change the cut speed for `Vector Engrave` down to match the cut speed of `Vector Cut`. Do all the `Vector Engrave` operations first to do all the interior features till they have cut through. You can then do the outside `Vector Cut` operations to cut the outside of the part(s). This ensures the material does not move and does not require loading multiple documents (and possibly needing to manually align them).
+    * Better here to use or convert the file to SVG (eg: using Inkscape). Make all inside cut lines BLUE (`Vector Engrave`), and all outside cuts RED (`Vector Cut`). Change the cut speed for `Vector Engrave` down to match the cut speed of `Vector Cut`. Do all the `Vector Engrave` operations first to do all the interior features till they have cut through. You can then do the outside `Vector Cut` operations to cut the outside of the part(s). This ensures the material does not move and does not require loading multiple documents (and possibly needing to manually align them).
 
 
 ### Resources
