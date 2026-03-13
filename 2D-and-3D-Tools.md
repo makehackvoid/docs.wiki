@@ -7,7 +7,7 @@ Laser cutters, 3D printers and associated equipment at the space.
 **Status**: ✅ OPERATIONAL
 
 > [!CAUTION]
-> **DO NOT** adjust the laser power (current) knob, as this will shorten the life of the laser tube.
+> **DO NOT** adjust the laser power (current) knob, as this will shorten the life of the laser tube. Max laser drive current is 10mA.
 
 ### Usage
 
