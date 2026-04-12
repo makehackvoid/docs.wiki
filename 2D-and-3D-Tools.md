@@ -60,31 +60,23 @@ When using DXF:
 
 # 3D Printers 
 
-## Creality CR-10S Pro V2
+## Elegoo Centauri Carbon
 
 <dl>
-<dt>Status</dt><dd>✅ OPERATIONAL</dd>
+<dt>Status</dt><dd>✅ NOT OPERATIONAL</dd>
 <dt>Nozzle</dt><dd>0.4mm</dd>
-<dt>Print volume</dt><dd>300x300x400mm</dd>
-<dt>Cura profile</dt><dd>Creality CR-10S Pro</dd>
+<dt>Filament</dt><dd>1.75mm PLA</dd>
+<dt>Print volume</dt><dd>256x256x256mm</dd>
+<dt>Cura/OrcaSlicer profile</dt><dd>Use "Elegoo Centauri Carbon" profiles in Cura/OrcaSlicer</dd>
 </dl>
 
-### Intermediate (Recommended)
+Default settings in Cura or OrcaSlicer pretty much just work for this printer.
 
-* Under **Support** (when enabled) change the default `Support Overhang Angle` to `46°`. This will stop Cura generating supports for 45 degree fillets and edges. The printer should be able to do 50° overhangs with 0.2mm layer heights, if not larger (actual value depends on layer height to layer width ratio).
-* Under **Build Plate Adhesion**, if using `Skirt`, change `Skirt Height` to `1`.
-    * The skirt prints first 10mm (adjustable) beyond the edge of the print. This will allow you to see if the plastic is adhering to the bed properly before the first layer of your object(s) start printing.
-
-### (Advanced) 
-
-```
-G28 ;Home
-G29 ;Auto bed Level
-M500 ; save mesh to eeprom
-M420 S1 ;Save and use mesh
-```
+Can also printer other plastics than PLA, though best to chat to someone to confirm any specifics.
 
 ### Resources
+- [Product Page](https://au.elegoo.com/products/centauri-carbon)
+- [Wiki](https://wiki.elegoo.com/en/Centauri-carbon)
 
 ## Voxelabs Aquilla X2
 
@@ -92,7 +84,7 @@ M420 S1 ;Save and use mesh
 > _Printer uses a modified Cura Ender 3 V2 profile with reduced bed size and changed start/end G-code_
 
 <dl>
-<dt>Status</dt><dd>✅ OPERATIONAL</dd>
+<dt>Status</dt><dd>❌ NOT OPERATIONAL - Being upgraded</dd>
 <dt>Nozzle</dt><dd>0.4mm</dd>
 <dt>Filament</dt><dd>1.75mm PLA</dd>
 <dt>Print volume</dt><dd>225x225x250mm</dd>
@@ -209,7 +201,7 @@ Cura on the PC next to the laser cutter has been set up with a suitable profile.
 
 ## Lulzbot Taz 5
 
-**Status**: ❌ NOT OPERATIONAL
+**Status**: ❌ NOT OPERATIONAL - Being upgraded
 
 ### Resources
  - [Manual](https://download.lulzbot.com/TAZ/5.0.1/documentation/Manual/Manual.pdf) - At Lulzbot
@@ -227,6 +219,31 @@ Nozzle: 0.7mm. Filament: 1.75mm PLA/ABS. Hand-held operation.
 
  - [Manual and Getting Started](https://support.cocoonproducts.com.au/hc/en-au/sections/360000183235-Cocoon-Create-3D-Pen) - At Cocoon
 
+## Creality CR-10S Pro V2
+
+<dl>
+<dt>Status</dt><dd>❌ RETIRED - Details kept for info purposes</dd>
+<dt>Nozzle</dt><dd>0.4mm</dd>
+<dt>Print volume</dt><dd>300x300x400mm</dd>
+<dt>Cura profile</dt><dd>Creality CR-10S Pro</dd>
+</dl>
+
+### Intermediate (Recommended)
+
+* Under **Support** (when enabled) change the default `Support Overhang Angle` to `46°`. This will stop Cura generating supports for 45 degree fillets and edges. The printer should be able to do 50° overhangs with 0.2mm layer heights, if not larger (actual value depends on layer height to layer width ratio).
+* Under **Build Plate Adhesion**, if using `Skirt`, change `Skirt Height` to `1`.
+    * The skirt prints first 10mm (adjustable) beyond the edge of the print. This will allow you to see if the plastic is adhering to the bed properly before the first layer of your object(s) start printing.
+
+### (Advanced) 
+
+```
+G28 ;Home
+G29 ;Auto bed Level
+M500 ; save mesh to eeprom
+M420 S1 ;Save and use mesh
+```
+
+### Resources
 
 ## Sunbeam VAC440 FoodSaver Vacuum packaging system
 
