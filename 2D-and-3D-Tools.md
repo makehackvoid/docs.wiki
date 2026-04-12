@@ -63,7 +63,7 @@ When using DXF:
 ## Elegoo Centauri Carbon
 
 <dl>
-<dt>Status</dt><dd>✅ NOT OPERATIONAL</dd>
+<dt>Status</dt><dd>✅ OPERATIONAL</dd>
 <dt>Nozzle</dt><dd>0.4mm</dd>
 <dt>Filament</dt><dd>1.75mm PLA</dd>
 <dt>Print volume</dt><dd>256x256x256mm</dd>
