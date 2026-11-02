@@ -77,11 +77,11 @@ Currently set up in router mode with the Ryobi RRT1600 Router mounted in it.
 - Ryobi R-150 Handy Router\
 750W, 24k RPM.
 
+# Sanders
+
 - Makita 9035 Finishing Sander\
 [Manual](https://www.manualslib.com/manual/98485/Makita-9035.html) - At ManualsLib\
 93 mm x 185 mm sanding pad size, 10k rev/min
-
-# Sanders
 
 - Makita BO3700-SP Finishing Sander\
 [Manual](https://www.manualslib.com/manual/98504/Makita-Bo3700.html) - At ManualsLib\
