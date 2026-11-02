@@ -127,7 +127,7 @@ _**Requires supervision during use.**_
 - Baumr-AG BWL-06 Mini Wood Turning Lathe\
 [Product Page(https://www.baumr-ag.com.au/product/baumr-ag-600w-450-x-250mm-mini-wood-lathe-turning-machine/)\
 [Manual](http://www.datastreamserver.com/manuals/TOLLATBMRAW06-manual.pdf) - At Baumr-AG\
-600W, Max workpiece size: 450mm long x 250mm wide, Face plate 145mm, Spindle Nose Taper/Thread: MT2/M33, 700/1000/1430/2000/2750 rotations/min.
+600W, Max workpiece size: 450mm long x 250mm wide, Face plate 145mm, Spindle Nose Taper/Thread: MT2/M33, 700/1000/1430/2000/2750 rotations/min.\
 On loan from Stuart Young - currently NOT at the space.
 
 - Fisher CH-16N Drill Press\
