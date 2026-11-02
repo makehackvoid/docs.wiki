@@ -61,7 +61,7 @@ Cannot find an exact manual. Similar to the [BAS316](https://www.manualslib.com/
 [Manual](https://github.com/makehackvoid/docs/blob/main/tools/ryobi/RCO2300%20-%20User%20Manual.pdf) - Local\
 [Manual](https://ttianz.widen.net/content/ebu5mr34mf/original/RCO2300---User-Manual.pdf?u=80nmdp&download=true) - At Ryobi Australia\
 2300W, 355mm wheel dia, 3mm thick, 25.4mm arbor, 4280 rpm (no load), 91.5 dB(A) pressure, 104.5 dB(A) power.\
-On loan from Stuart Young - currently NOT at the space.
+_**On loan from Stuart Young - currently NOT at the space.**_
 
 # Routers
 
@@ -128,7 +128,7 @@ _**Requires supervision during use.**_
 [Product Page(https://www.baumr-ag.com.au/product/baumr-ag-600w-450-x-250mm-mini-wood-lathe-turning-machine/)\
 [Manual](http://www.datastreamserver.com/manuals/TOLLATBMRAW06-manual.pdf) - At Baumr-AG\
 600W, Max workpiece size: 450mm long x 250mm wide, Face plate 145mm, Spindle Nose Taper/Thread: MT2/M33, 700/1000/1430/2000/2750 rotations/min.\
-On loan from Stuart Young - currently NOT at the space.
+_**On loan from Stuart Young - currently NOT at the space.**_
 
 - Fisher CH-16N Drill Press\
 16mm chuck, Belt drive, 16 speeds, 162/250/300/366/433/458/516/608/658/683/1166/1291/1416/1833/2166/3000 RPM
